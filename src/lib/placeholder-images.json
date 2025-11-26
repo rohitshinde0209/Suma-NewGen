@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "featured-post",
+      "description": "Abstract technology background",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWNobm9sb2d5JTIwYWJzdHJhY3R8ZW58MHx8fHwxNzY0MDcwOTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "technology abstract"
+    },
+    {
+      "id": "post-1",
+      "description": "A person coding on a laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1617042375876-a13e36732a04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGV2ZWxvcGVyJTIwY29kaW5nfGVufDB8fHx8MTc2NDE0MTIzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "developer coding"
+    },
+    {
+      "id": "post-2",
+      "description": "A vibrant city skyline at dusk",
+      "imageUrl": "https://images.unsplash.com/photo-1575380591643-b2c92368dc6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaXR5JTIwc2t5bGluZXxlbnwwfHx8fDE3NjQxMDk5MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city skyline"
+    },
+    {
+      "id": "post-3",
+      "description": "Minimalist desk setup",
+      "imageUrl": "https://images.unsplash.com/photo-1449247709967-d4461a6a6103?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwZGVza3xlbnwwfHx8fDE3NjQxMjc5MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist desk"
+    },
+    {
+      "id": "post-4",
+      "description": "Brainstorming session with sticky notes",
+      "imageUrl": "https://images.unsplash.com/photo-1650831432942-aa352df4e9b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZWFtJTIwYnJhaW5zdG9ybWluZ3xlbnwwfHx8fDE3NjQxNDE2ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team brainstorming"
+    },
+    {
+      "id": "post-5",
+      "description": "Close-up of a server rack",
+      "imageUrl": "https://images.unsplash.com/photo-1580106815433-a5b1d1d53d85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkYXRhJTIwY2VudGVyfGVufDB8fHx8MTc2NDA4OTkxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data center"
+    }
+  ]
 }
